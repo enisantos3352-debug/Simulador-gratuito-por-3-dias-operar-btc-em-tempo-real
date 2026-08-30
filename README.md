@@ -1,0 +1,1 @@
+# Simulador-gratuito-por-3-dias-operar-btc-em-tempo-real
